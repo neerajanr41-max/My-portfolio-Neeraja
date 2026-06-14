@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio</title>
+<style>
+    label{
+        display:block;
+        margin-top:10px;
+    }
+    button{
+        display:block;
+        margin:10px auto;
+    }
+    .hero {
+    background-color: #93785B;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px;
+    min-height: 30vh;
+}
+
+.hero-image img {
+    width: 400px;
+    border-radius: 10px;
+}
+
+header {
+    background-color: #865D36;
+    color: white;
+    text-align: center;
+    padding: 80px;
+}
+
+section {
+    padding: 80px;
+}
+
+section:nth-child(odd) {
+    background-color: #865D36;
+    color: white;
+}
+
+section:nth-child(even) {
+    background-color: #93785B;
+    color: white;
+}
+section:not(.hero) {
+    text-align: center;
+}
+ul, ol {
+    display: inline-block;
+    text-align: left;
+}
+h1, h2{
+    color: #FFCC70;
+}
+</style>    
+</head>
+<body>
+<header>
+    <h1>My Portfolio</h1>
+    <p>Welcome to my portfolio page. I'm a beginner web developer learning HTML.</p>
+</header>
+<section class="hero">
+    <div class="hero-text">
+        <h1>Neeraja N R</h1>
+        <p>Aspiring frontend developer learning HTML, CSS and JavaScript.</p>
+    </div>
+    <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=600&q=80" alt="Field">
+    </div>
+</section>
+<section>
+    <h2>About Me</h2>
+    <p>
+     I'm passionate about creating clean and user-friendly websites.<br><br>
+
+    As a  Btech CSE student, I'm continuously learning new technologies,
+    practicing coding challenges, and building projects.<br><br>
+
+    My goal is to improve my development skills and create
+    better web experiences.
+    </p>
+</section>
+<section>
+    <h2>Projects</h2>
+    <ul>
+        <li>Personal Portfolio</li>
+        <li>Simple Landing Page</li>
+        <li>Contact Form Example</li>
+    </ul>    
+</section>  
+<section>
+    <h2>Skills</h2>
+    <ol>
+        <li>HTML</li>
+        <li>CSS basics</li>
+        <li>JavaScript basics</li>
+    </ol>
+</section> 
+<section>
+    <h2>Contact</h2>
+<form>
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name">
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email">
+    <label for="message">Message:</label>
+    <textarea id="message" name="message" rows="5" cols="40"></textarea>
+    <button type="submit">Send</button>
+</form>
+</section> 
+
+</body>
+</html>
